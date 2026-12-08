@@ -2,12 +2,12 @@
 # MODULE 2: Targeted SNP Retrieval via biomaRt
 # AUTHOR: Kuncha Shashidhar
 # 
-# 🧬 ABOUT THE DATA:
+# ABOUT THE DATA:
 # Format: Online Ensembl Database (Accessed via API)
 # Description: Extracting all known Single Nucleotide Polymorphisms (SNPs) 
 #              that map to a specific target protein using its UniProt ID.
 # 
-# 🔍 REAL WORLD APPLICATION:
+# REAL WORLD APPLICATION:
 # When researching a specific disease-linked protein, researchers must 
 # pull all known population variants (rsIDs) associated with that gene to 
 # determine if a patient's specific mutation has been previously documented.
@@ -23,16 +23,16 @@ cat("\n--- Retrieving SNPs for Target UniProt ID ---\n")
 # Depending on server traffic, execution may take a moment.
 
 # 1. Connect to the Ensembl Human Variation Database
-# snp_mart <- useMart("ENSEMBL_MART_SNP", dataset = "hsapiens_snp")
+ snp_mart <- useMart("ENSEMBL_MART_SNP", dataset = "hsapiens_snp")
 
 # 2. Define the target UniProt ID (e.g., Q6ZVT0)
-# target_uniprot <- "Q6ZVT0"
+ target_uniprot <- "Q6ZVT0"
 
 # 3. Query the database for SNPs mapped to this specific protein
-# snp_results <- getBM(attributes = c('refsnp_id', 'chr_name', 'chrom_start', 'chrom_end'),
-#                      filters = 'uniprot_swissprot',
-#                      values = target_uniprot,
-#                      mart = snp_mart)
+ snp_results <- getBM(attributes = c('refsnp_id', 'chr_name', 'chrom_start', 'chrom_end'),
+                      filters = 'uniprot_swissprot',
+                      values = target_uniprot,
+                      mart = snp_mart)
 
 # Example output structure:
 mock_results <- data.frame(
