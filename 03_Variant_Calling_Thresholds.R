@@ -2,13 +2,13 @@
 # MODULE 3: Variant Calling Thresholds (Sensitivity vs Specificity)
 # AUTHOR: Kuncha Shashidhar
 # 
-# 🧬 ABOUT THE DATA:
+# ABOUT THE DATA:
 # Format: Simulated Variant Call Table
 # Description: Sequencing inherently produces errors. When calling a variant, 
 #              we must decide how many independent reads (read depth/count) 
 #              must show the mutation before we believe it is real.
 # 
-# 🔍 REAL WORLD APPLICATION:
+# REAL WORLD APPLICATION:
 # Setting a low read-count threshold (e.g., 10x) increases sensitivity 
 # (finding rare tumor sub-clones) but introduces false positives. A high 
 # threshold (e.g., 30x) increases specificity (highly reliable calls) but 
