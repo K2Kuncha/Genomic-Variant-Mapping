@@ -2,14 +2,14 @@
 # MODULE 1: Chromosomal Gene Enrichment & Spatial Distribution
 # AUTHOR: Kuncha Shashidhar
 # 
-# 🧬 ABOUT THE DATA:
+# ABOUT THE DATA:
 # Format: Genomic coordinates and feature annotations.
 # Description: Protein-coding genes are not distributed uniformly across 
 #              chromosomes. Mapping their density helps identify 
 #              transcriptionally active euchromatic regions versus dense, 
 #              gene-poor heterochromatic/centromeric zones.
 # 
-# 🔍 REAL WORLD APPLICATION:
+# REAL WORLD APPLICATION:
 # Creating sliding-window density maps (e.g., across Chromosome 4) to 
 # visualize regions of high genetic activity, which are often hotspots 
 # for structural variants or chromosomal translocations in cancer.
@@ -44,7 +44,7 @@ cat("\nHigh Density Windows (Transcriptionally Active / Euchromatic):\n")
 print(high_density)
 
 # Basic Visualization of Gene Distribution
-# barplot(chr4_windows$Gene_Count, names.arg = chr4_windows$Window,
-#         main = "Protein Coding Gene Distribution (Chromosome 4)",
-#         xlab = "Sliding Window", ylab = "Number of Genes",
-#         col = ifelse(chr4_windows$Gene_Count > 150, "red", "steelblue"))
+ barplot(chr4_windows$Gene_Count, names.arg = chr4_windows$Window,
+         main = "Protein Coding Gene Distribution (Chromosome 4)",
+         xlab = "Sliding Window", ylab = "Number of Genes",
+         col = ifelse(chr4_windows$Gene_Count > 150, "red", "steelblue"))
